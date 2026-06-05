@@ -47,4 +47,5 @@ At Air System srl I handle order management, logistics and marketing communicati
 ### 📫 Contatti · Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessandro-loiacono-2a6780270/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/ale_loiac/)
 📍 Italia · Italy
