@@ -1,6 +1,6 @@
 # Alessandro Loiacono
 
-**🇮🇹 Responsabile Logistica & Comunicazioni Marketing @Air System srl**
+**🇮🇹 Responsabile Logistica & Gestione Ordini @Air System srl**
 Trasformo processi manuali in automazioni che lavorano da sole, anche di notte e nel weekend.
 In Air System srl mi occupo di gestione ordini, logistica e comunicazioni marketing, con un focus sull''ottimizzazione dei processi interni tramite automazione software. Quando un''attività diventa ripetitiva, la automatizzo in Python.
 
